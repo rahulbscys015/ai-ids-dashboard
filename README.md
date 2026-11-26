@@ -19,7 +19,7 @@ The static `data.js` contains three embedded sources:
 - **Real** — 28,000 NSL-KDD flows and 50 reported alerts.
 - **Live local** — empty until a capture is made through the local backend.
 
-Live traffic has no ground truth. When local mode is active, the dashboard labels performance figures as reference-model metrics.
+Live traffic has no ground truth. When local mode is active, the dashboard labels performance figures as reference-model metrics and flags a bounded relative-triage queue as `relative_live`, so benign captures still produce a reviewable alert list.
 
 ## Static preview
 
