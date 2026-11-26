@@ -39,7 +39,7 @@ python -m ai_ids local --port 8765 --open
 
 Or double-click `START_LOCAL_DASHBOARD.bat` on Windows. Open `http://127.0.0.1:8765/`.
 
-Live capture uses Scapy. On Windows it needs Npcap and usually administrator rights; the dashboard reports capture errors instead of crashing. Interface suggestions include Windows friendly names such as `Wi-Fi`. Set a capture window in **Seconds** (default 15) or a **Max packets** limit; rows refresh every two seconds while capturing and the final snapshot is analysed automatically when a bounded run ends.
+Live capture uses Scapy. On Windows it needs Npcap and usually administrator rights; the dashboard reports capture errors instead of crashing. Interface suggestions include Windows friendly names such as `Wi-Fi`. Click **Start sniffing** from Sample, Real or Live local; the UI switches to Live local automatically. Set a capture window in **Seconds** (default 15) or a **Max packets** limit; rows refresh every two seconds while capturing and the final snapshot is analysed automatically when a bounded run ends.
 
 Full instructions: [LOCAL_DASHBOARD.md](LOCAL_DASHBOARD.md). Blocking behaviour: [BLOCKING.md](BLOCKING.md).
 
