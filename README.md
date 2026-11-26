@@ -10,7 +10,7 @@ The same interface works in two ways:
 
 | Mode | How it runs | Available controls |
 | --- | --- | --- |
-| Static GitHub Pages | Open the live site or serve this folder with any static HTTP server | Sample / Real / Live data switching, charts, traffic table, alert feed and detail drawers |
+| Static GitHub Pages | Intended site (currently unavailable) or serve this folder with any static HTTP server | Sample / Real / Live data switching, charts, traffic table, alert feed and detail drawers; local controls show setup guidance |
 | Local backend | Start the main project with `python -m ai_ids local --open` or `START_LOCAL_DASHBOARD.bat` | All static views plus sniff start/stop, analysis, block rules, firewall command generation and one-click report bundles |
 
 The static `data.js` contains three embedded sources:
@@ -27,7 +27,7 @@ Live traffic has no ground truth. When local mode is active, the dashboard label
 python -m http.server 8766
 ```
 
-Open `http://127.0.0.1:8766/index.html`. The status chip will show **Static view**, which is expected because a browser cannot call the local APIs. The UI only probes local APIs on port 8765 or when `?backend=1` is present, so static hosting produces no failed API requests.
+Open `http://127.0.0.1:8766/index.html`. The status chip will show **Static view**, which is expected because a browser cannot call the local APIs. The UI only probes local APIs on port 8765 or when `?backend=1` is present, so static hosting produces no failed API requests. **Start sniffing**, **Analyse** and **Generate report** stay clickable in static view and explain that `START_LOCAL_DASHBOARD.bat` (or `python -m ai_ids local --open`) is required.
 
 ## Full local mode
 
