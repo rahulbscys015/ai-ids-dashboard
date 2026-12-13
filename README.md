@@ -2,7 +2,7 @@
 
 Interactive SOC dashboard for the [AI-Based Intrusion Detection System](https://github.com/rahulbscys015/ai-ids-cyber-law-mapping).
 
-Intended static site: `https://rahulbscys015.github.io/ai-ids-dashboard/`. It is currently unavailable because the source repository is private on this account; use the static preview or local backend below.
+Live static site: `https://rahulbscys015.github.io/ai-ids-dashboard/`. You can also serve this folder locally or use the local backend below.
 
 ## What this dashboard shows
 
@@ -10,7 +10,7 @@ The same interface works in two ways:
 
 | Mode | How it runs | Available controls |
 | --- | --- | --- |
-| Static GitHub Pages | Intended site (currently unavailable) or serve this folder with any static HTTP server | Sample / Real / Live data switching, charts, traffic table, alert feed and detail drawers; local controls show setup guidance |
+| Static GitHub Pages | The live site or serve this folder with any static HTTP server | Sample / Real / Live data switching, charts, traffic table, alert feed and detail drawers; local controls show setup guidance |
 | Local backend | Start the main project with `python -m ai_ids local --open` or `START_LOCAL_DASHBOARD.bat` | All static views plus sniff start/stop, analysis, block rules, firewall command generation and one-click report bundles |
 
 The static `data.js` contains three embedded sources:
